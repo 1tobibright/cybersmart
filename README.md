@@ -4,6 +4,8 @@
 Towson University · ITEC 231: Fundamentals of Web Technologies  
 August–December 2026
 
+**Evidence:** Live project and two screenshots. Source files have not been published here.
+
 ## Overview
 
 CyberSmart is a multi-page cybersecurity awareness website I designed, developed and deployed for my final web technologies project. It translates everyday security concepts into an accessible educational experience.
